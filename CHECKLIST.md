@@ -2,4 +2,4 @@
 
 - [ ] Code runs without errors
 - [ ] All required files are included
-- [ ] Submission folder is verified
+- [ ] Delete all source files before submitting
